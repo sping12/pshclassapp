@@ -25,3 +25,5 @@ GitHub Pages 업데이트 시 HTML 4개, theme.css, classroom-tools.js를 함께
 GitHub Pages 업데이트 시 모든 HTML/CSS/JS를 함께 교체하고 필요시 Ctrl+F5.
 
 [v0.5.1] 차임벨과 타이머 버튼을 화면 오른쪽 중앙 세로형 도구 바로 이동. 타이머 창 기능과 데이터 저장 키 유지. 모든 HTML, theme.css, classroom-tools.js 교체.
+
+[v0.5.2] 우측 QR코드 버튼: 중앙 플로팅 창, 제목 드래그, 중앙 복귀, 이미지 선택/드롭/붙여넣기. QR 창이 열린 동안 이미지 붙여넣기 지원. QR 분석 결과는 현재 페이지에서만 유지. 외부 QR 라이브러리 로딩에 인터넷이 필요할 수 있으며 주소 안전을 보증하지 않습니다.
